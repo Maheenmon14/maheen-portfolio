@@ -1486,6 +1486,22 @@ footer p {
     color: #f4cf8a;
 }
 
+
+/*certificate image preview */
+#certificates .certificate-preview {
+    display: block;
+    width: 100%;
+    max-height: 200px;
+    margin-bottom: 18px;
+    object-fit: contain;
+    object-position: center;
+    background: #211713;
+    border: 2px solid #a97945;
+    padding: 5px;
+    image-rendering: auto;
+}
+
+
 /* Responsive */
 @media (max-width: 650px) {
     #certificates {
